@@ -1,0 +1,39 @@
+:root{--navy:#0d2752;--yellow:#ffc933;--bg:#f2f6fc;--green:#0b7a45;--text:#17233a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:16px 20px}
+h1,h2{line-height:1.2;font-weight:800;margin:0 0 16px}
+h1{font-size:clamp(2rem,6vw,3.6rem);max-width:16ch}
+h2{font-size:clamp(1.5rem,4vw,2.1rem)}
+a{color:inherit}
+section{scroll-margin-top:12px}
+section.wrap{padding-top:48px;padding-bottom:32px}
+.notice{margin:0;background:var(--yellow);text-align:center;padding:6px 12px;font-size:.85rem;font-weight:600}
+header{display:flex;justify-content:space-between;align-items:center}
+.hero{background:var(--navy);color:#fff;padding:48px 0}
+.hero p{max-width:52ch}
+.btn{display:inline-block;background:var(--green);color:#fff;border:2px solid var(--green);border-radius:10px;padding:12px 20px;font:600 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer;text-align:center}
+.btn.small{padding:6px 16px}
+.btn.outline{background:none;color:var(--green)}
+:focus-visible{outline:3px solid #e59b00;outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--navy)}
+#saran{font-weight:600}
+.paket{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:14px}
+.card{background:#fff;border:2px solid #d8e1f0;border-radius:16px;padding:18px;display:flex;flex-direction:column}
+.card.pas{border-color:var(--navy);background:#fff8e1}
+.card h3{margin:0;font-size:1.8rem;color:var(--navy)}
+.card p{margin:6px 0}
+.harga{font-size:1.35rem;font-weight:800}
+.card .btn{margin-top:auto}
+.catatan,footer{font-size:.85rem;color:#4c5a73}
+.form-area{display:grid;gap:28px;grid-template-columns:1fr 1.2fr}
+form{background:#fff;border-radius:16px;padding:22px;display:grid;gap:12px}
+label{font-weight:600;display:block}
+input:not([type=range]):not([type=checkbox]),select,textarea{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid #9aa9c4;border-radius:8px;font:inherit;background:#fff;color:inherit}
+.cek{font-weight:400;font-size:.9rem}
+.link{background:none;border:0;padding:0;text-align:left;text-decoration:underline;cursor:pointer;font:inherit;color:var(--navy)}
+details{background:#fff;border-radius:10px;padding:12px 16px;margin-bottom:8px}
+summary{font-weight:600;cursor:pointer}
+@media(max-width:760px){.form-area{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
