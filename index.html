@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar WiFi Rumah XL HOME lewat Sales</title>
+<meta name="description" content="Cek paket, harga, dan coverage XL HOME. Daftar lewat WhatsApp sales.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="notice">Halaman pendaftaran melalui sales. Bukan website resmi XL.</p>
+<header class="wrap">
+  <strong>Daftar WiFi Rumah</strong>
+  <a class="btn small" href="#daftar">Daftar</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <h1>Pasang WiFi XL HOME, cukup lewat WhatsApp</h1>
+    <p>Pilih paket, isi alamat, lalu kirim. Kami bantu cek jaringan di rumah Anda sebelum ada transaksi.</p>
+    <a class="btn" href="#paket">Lihat paket dan harga</a>
+  </div>
+</section>
+
+<section id="paket" class="wrap">
+  <h2>Berapa perangkat di rumah Anda?</h2>
+  <label for="perangkat" class="range-label">Sekitar <output id="jumlah">8</output> perangkat (HP, TV, laptop, CCTV)</label>
+  <input id="perangkat" type="range" min="1" max="20" value="8">
+  <p id="saran" aria-live="polite"></p>
+  <div id="daftarPaket" class="paket"></div>
+  <p class="catatan">Referensi: <a href="https://home.xl.co.id/paket" target="_blank" rel="noopener">daftar paket XL HOME</a>, dicek 22 Desember 2026. Harga, promo, dan ketersediaan dapat berubah, mohon konfirmasi sebelum transaksi.</p>
+</section>
+
+<section id="daftar" class="wrap form-area">
+  <div>
+    <h2>Daftar sekarang</h2>
+    <ol>
+      <li>Kirim data lewat WhatsApp.</li>
+      <li>Sales mengecek coverage alamat Anda.</li>
+      <li>Harga dan syarat dikonfirmasi, baru dijadwalkan pemasangan.</li>
+    </ol>
+  </div>
+  <form id="form">
+    <label>Nama lengkap<input name="nama" autocomplete="name" required></label>
+    <label>Nomor WhatsApp<input name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required></label>
+    <label>Kabupaten/Kota<input name="kota" required></label>
+    <label>Alamat pemasangan<textarea name="alamat" rows="3" placeholder="Jalan, nomor rumah, RT/RW, desa, kecamatan" required></textarea></label>
+    <button type="button" id="lokasi" class="link">Sertakan titik lokasi saya (opsional)</button>
+    <label>Paket<select name="paket" id="pilihPaket"></select></label>
+    <label class="cek"><input type="checkbox" required> Saya setuju data ini dikirim ke sales untuk dihubungi.</label>
+    <button class="btn" name="aksi" value="daftar">Daftar lewat WhatsApp</button>
+    <button class="btn outline" name="aksi" value="coverage">Cek coverage dulu</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+
+<section class="wrap faq">
+  <h2>Pertanyaan umum</h2>
+  <details><summary>Apakah alamat saya pasti terjangkau?</summary><p>Belum tentu. Jaringan perlu dicek per alamat.</p></details>
+  <details><summary>Apakah harga sudah termasuk PPN?</summary><p>Harga besar belum termasuk PPN. Harga setelah PPN tertulis di bawahnya.</p></details>
+  <details><summary>Apa syarat berlangganannya?</summary><p>Lihat <a href="https://home.xl.co.id/bantuan?slug=syarat-berlangganan" target="_blank" rel="noopener">syarat berlangganan resmi</a> atau tanyakan ke sales.</p></details>
+</section>
+</main>
+<footer class="wrap">Dikelola oleh sales, bukan situs resmi XL. XL HOME adalah merek milik pemiliknya.</footer>
+<script src="script.js"></script>
+</body>
+</html>
