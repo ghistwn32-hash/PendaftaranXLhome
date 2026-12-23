@@ -9,9 +9,9 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="notice">Halaman pendaftaran melalui sales. Bukan website resmi XL.</p>
+<p class="notice">Halaman pendaftaran melalui sales. Saya Ogi setiawan Salam Kenal.</p>
 <header class="wrap">
-  <strong>Daftar WiFi Rumah by Ogi Setiawan Sales XL Berkualitas</strong>
+  <strong>Daftar WiFi Rumah</strong>
   <a class="btn small" href="#daftar">Daftar</a>
 </header>
 
@@ -30,7 +30,21 @@
   <input id="perangkat" type="range" min="1" max="20" value="8">
   <p id="saran" aria-live="polite"></p>
   <div id="daftarPaket" class="paket"></div>
-  <p class="catatan">Referensi: <a href="https://home.xl.co.id/paket" target="_blank" rel="noopener">daftar paket XL HOME</a>, dicek 22 Desember 2026. Harga, promo, dan ketersediaan dapat berubah, mohon konfirmasi sebelum transaksi.</p>
+  <p class="catatan">Referensi: <a href="https://home.xl.co.id/paket" target="_blank" rel="noopener">daftar paket XL HOME</a>, dicek 23 Desember 2026. Harga, promo, dan ketersediaan dapat berubah, mohon konfirmasi sebelum transaksi.</p>
+</section>
+
+<section id="fwa" class="wrap">
+  <h2>WiFi tanpa kabel (FWA)</h2>
+  <p>Memakai jaringan seluler, cocok jika rumah belum terjangkau fiber. Ada batas wajar (FUP) 1.024 GB per periode tagihan, setelah itu kecepatan dapat disesuaikan.</p>
+  <div id="daftarFwa" class="paket"></div>
+  <p class="catatan">Harga FWA dihimpun dari situs sales, belum terverifikasi di situs resmi. Wajib dikonfirmasi beserta ketersediaan wilayahnya.</p>
+</section>
+
+<section id="tv" class="wrap">
+  <h2>WiFi fiber + TV (STB)</h2>
+  <p>Tambahan biaya di atas harga paket WiFi fiber.</p>
+  <div id="daftarTv" class="paket"></div>
+  <p class="catatan">Sesuai poster promo: harga belum termasuk PPN dan paket TV hanya tersedia di kota tertentu. Tanyakan biaya serta ketentuan STB ke sales.</p>
 </section>
 
 <section id="daftar" class="wrap form-area">
@@ -49,6 +63,7 @@
     <label>Alamat pemasangan<textarea name="alamat" rows="3" placeholder="Jalan, nomor rumah, RT/RW, desa, kecamatan" required></textarea></label>
     <button type="button" id="lokasi" class="link">Sertakan titik lokasi saya (opsional)</button>
     <label>Paket<select name="paket" id="pilihPaket"></select></label>
+    <label>Add-On TV (khusus fiber)<select name="tv" id="pilihTv"></select></label>
     <label class="cek"><input type="checkbox" required> Saya setuju data ini dikirim ke sales untuk dihubungi.</label>
     <button class="btn" name="aksi" value="daftar">Daftar lewat WhatsApp</button>
     <button class="btn outline" name="aksi" value="coverage">Cek coverage dulu</button>
@@ -60,6 +75,7 @@
   <h2>Pertanyaan umum</h2>
   <details><summary>Apakah alamat saya pasti terjangkau?</summary><p>Belum tentu. Jaringan perlu dicek per alamat.</p></details>
   <details><summary>Apakah harga sudah termasuk PPN?</summary><p>Harga besar belum termasuk PPN. Harga setelah PPN tertulis di bawahnya.</p></details>
+  <details><summary>Ada kontrak minimum?</summary><p>Ya, 12 bulan. Berhenti lebih awal dikenakan penalti Rp1.000.000 (<a href="https://home.xl.co.id/syarat-ketentuan" target="_blank" rel="noopener">ketentuan resmi</a>).</p></details>
   <details><summary>Apa syarat berlangganannya?</summary><p>Lihat <a href="https://home.xl.co.id/bantuan?slug=syarat-berlangganan" target="_blank" rel="noopener">syarat berlangganan resmi</a> atau tanyakan ke sales.</p></details>
 </section>
 </main>
